@@ -18,14 +18,14 @@ jsonpointer              == 3.1.1
 langchain-core           == 1.6.3
 langchain-protocol       == 0.0.19
 langchain-text-splitters == 1.1.2
-langsmith                == 0.12.5
+langsmith                == 0.16.12
 markdown-it-py           == 4.2.0
 mdurl                    == 0.1.2
+meteorjson               == 3.13.0
 neo4j                    == 6.3.1
 neo4j-graphrag           == 1.19.0
 numpy                    == 2.5.3
 openai                   == 3.14.1
-orjson                   == 3.12.0
 packaging                == 26.3
 pydantic                 == 2.13.5
 pydantic_core            == 2.46.5
